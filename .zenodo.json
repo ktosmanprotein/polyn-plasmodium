@@ -5,5 +5,5 @@
   "creators": [{"name": "Osman, Khan Tanjid", "affiliation": "Independent researcher", "orcid": "0000-0001-9544-5288"}],
   "license": "MIT",
   "keywords": ["Plasmodium falciparum", "asparagine repeats", "low-complexity regions", "Laverania", "AlphaFold", "MalariaGEN Pf8", "microsatellites"],
-  "version": "1.0.0"
+  "version": "1.1.0"
 }

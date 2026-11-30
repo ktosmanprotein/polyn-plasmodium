@@ -1,0 +1,40 @@
+taxon	name	group	accession	organism	level	size_bp	annotation
+36329	Plasmodium falciparum	Apicomplexa	GCF_000002765.6	Plasmodium falciparum 3D7	Complete Genome	23292622	GCF_000002765.6-RS_2026_09
+5855	Plasmodium vivax	Apicomplexa	GCF_000002415.2	Plasmodium vivax	Chromosome	27007701	Annotation submitted by TIGR
+5823	Plasmodium berghei	Apicomplexa	GCF_900002375.2	Plasmodium berghei ANKA	Chromosome	18740246	Annotation submitted by WTSI
+5850	Plasmodium knowlesi	Apicomplexa	GCF_000006355.2	Plasmodium knowlesi strain H	Chromosome	24359384	Annotation submitted by Wellcome Trust Sanger Institute
+5811	Toxoplasma gondii	Apicomplexa	GCF_000006565.2	Toxoplasma gondii ME49	Chromosome	65633124	Annotation submitted by NCBI RefSeq
+5807	Cryptosporidium parvum	Apicomplexa	GCF_000165345.1	Cryptosporidium parvum Iowa II	Chromosome	9102324	Annotation submitted by NCBI RefSeq
+5875	Theileria parva	Apicomplexa	GCF_000165365.1	Theileria parva strain Muguga	Chromosome	8308027	Annotation submitted by TIGR
+5865	Babesia bovis	Apicomplexa	GCF_000165395.2	Babesia bovis T2Bo	Chromosome	8195476	Annotation submitted by The J. Craig Venter Institute
+5911	Tetrahymena thermophila	Ciliophora	GCF_000189635.1	Tetrahymena thermophila SB210	Scaffold	103014375	Annotation submitted by NCBI RefSeq
+5888	Paramecium tetraurelia	Ciliophora	GCF_000165425.1	Paramecium tetraurelia	Scaffold	72094543	Annotation submitted by Genoscope
+4787	Phytophthora infestans	Stramenopiles	GCF_000142945.1	Phytophthora infestans T30-4	Scaffold	228543505	Annotation submitted by Broad Institute
+35128	Thalassiosira pseudonana	Stramenopiles	GCF_000149405.2	Thalassiosira pseudonana CCMP1335	Chromosome	32437365	Annotation submitted by Diatom Consortium
+44689	Dictyostelium discoideum	Amoebozoa	GCF_000004695.1	Dictyostelium discoideum AX4	Chromosome	34149409	Annotation submitted by NCBI RefSeq
+5759	Entamoeba histolytica	Amoebozoa	GCF_000208925.1	Entamoeba histolytica HM-1:IMSS	Scaffold	20835395	Annotation submitted by J. Craig Venter Institute (TIGR)
+5691	Trypanosoma brucei	Discoba	GCF_000002445.2	Trypanosoma brucei brucei TREU927	Chromosome	26075494	Annotation submitted by Trypanosoma brucei consortium
+5664	Leishmania major	Discoba	GCF_000002725.2	Leishmania major strain Friedlin	Complete Genome	32855089	Annotation submitted by Friedlin Consortium
+5762	Naegleria gruberi	Discoba	GCF_000004985.1	Naegleria gruberi	Scaffold	40964085	Annotation submitted by US DOE Joint Genome Institute (JGI-PGF)
+5741	Giardia intestinalis	Metamonada	GCF_000002435.2	Giardia duodenalis	Chromosome	12078186	Annotation submitted by Marine Biological Laboratory
+5722	Trichomonas vaginalis	Metamonada	GCF_026262505.1	Trichomonas vaginalis G3	Chromosome	181466644	Annotation submitted by New York University
+4932	Saccharomyces cerevisiae	Fungi	GCF_000146045.2	Saccharomyces cerevisiae S288C	Complete Genome	12071326	SGD R64-5-1
+4896	Schizosaccharomyces pombe	Fungi	GCF_000002945.2	Schizosaccharomyces pombe	Chromosome	12571820	GCF_000002945.2-RS_2026_11
+5476	Candida albicans	Fungi	GCF_000182965.3	Candida albicans SC5314	Chromosome	14282666	CGD A22-s07-m01-r01
+5141	Neurospora crassa	Fungi	GCF_000182925.2	Neurospora crassa OR74A	Chromosome	41037538	Annotation submitted by Broad Institute
+162425	Aspergillus nidulans	Fungi	GCF_000011425.1	Aspergillus nidulans FGSC A4	Chromosome	29828291	Annotation submitted by Eurofungbase (Eurofung)
+5207	Cryptococcus neoformans	Fungi	GCF_000149245.1	Cryptococcus neoformans H99	Chromosome	18891193	Annotation submitted by Broad Institute
+5270	Ustilago maydis	Fungi	GCF_000328475.2	Mycosarcoma maydis	Chromosome	19664356	Annotation submitted by Broad Institute
+81824	Monosiga brevicollis	Choanoflagellata	GCF_000002865.3	Monosiga brevicollis MX1	Scaffold	41633360	Annotation submitted by DOE Joint Genome Institute
+45351	Nematostella vectensis	Metazoa	GCF_932526225.1	Nematostella vectensis	Chromosome	269418438	NCBI Nematostella vectensis Annotation Release 101
+6239	Caenorhabditis elegans	Metazoa	GCF_000002985.6	Caenorhabditis elegans	Complete Genome	100272607	WormBase WS298
+6183	Schistosoma mansoni	Metazoa	GCF_000237925.1	Schistosoma mansoni	Chromosome	364518427	Annotation submitted by Schistosoma Genome Network
+7227	Drosophila melanogaster	Metazoa	GCF_000001215.4	Drosophila melanogaster	Chromosome	143706478	FlyBase Release 6.54
+7165	Anopheles gambiae	Metazoa	GCF_943734735.2	Anopheles gambiae	Chromosome	264451381	GCF_943734735.2-RS_2023_12
+7460	Apis mellifera	Metazoa	GCF_003254395.2	Apis mellifera	Chromosome	225234541	NCBI Apis mellifera Annotation Release 104
+7091	Bombyx mori	Metazoa	GCF_030269925.1	Bombyx mori	Chromosome	461688958	GCF_030269925.1-RS_2024_01
+7719	Ciona intestinalis	Metazoa	GCF_018327825.1	Ciona intestinalis	Chromosome	140258035	GCF_018327825.1-RS_2026_01
+31033	Takifugu rubripes	Metazoa	GCF_901000725.3	Takifugu rubripes	Chromosome	384110215	GCF_901000725.3-RS_2026_03
+3702	Arabidopsis thaliana	Viridiplantae	GCF_000001735.4	Arabidopsis thaliana	Chromosome	119146348	Annotation submitted by TAIR and Araport
+3055	Chlamydomonas reinhardtii	Viridiplantae	GCF_000002595.2	Chlamydomonas reinhardtii	Chromosome	111098438	Annotation submitted by DOE Joint Genome Institute
+4530	Oryza sativa	Viridiplantae	GCF_034140825.1	Oryza sativa Japonica Group	Complete Genome	385710679	GCF_034140825.1-RS_2024_06
